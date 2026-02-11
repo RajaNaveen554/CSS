@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    padding:0px;
+    margin:0px;
+}
+nav{
+    display: flex;
+    min-width: 400px;
+    width: 100vw;
+    background-color: midnightblue;
+    color:white;
+    padding:10px 0px
+   
+}
+ul{
+   display: flex;
+   list-style: none;
+   gap:10px;  
+}
+li{
+    margin-left:10px;
+    cursor: pointer;
+}
+
+a:link{
+    color:white;
+    text-decoration: none;
+}
+a:visited{
+    color:white;
+}
+a:hover
+{
+    color:orangered;
+    font-size: 1.2rem;
+}
+.image-top{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    width: 70px;
+}
