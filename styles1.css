@@ -1,0 +1,18 @@
+/*
+Properties
+________
+width
+height
+margin
+padding
+border
+*/
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: green;
+    border: 10px solid blue;
+    margin: 50px;
+    padding: 50px;
+    box-sizing: border-box;
+}
